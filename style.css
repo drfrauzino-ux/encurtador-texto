@@ -1,0 +1,4 @@
+body {font-family: sans-serif; background-color: #0f172a; color: #f8fafc; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0;}
+main {background-color: #1e293b; padding: 30px; border-radius: 12px; width: 400px;}
+textarea, input {width: 100%; padding: 10px; margin-bottom: 12px; border-radius: 8px; box-sizing: border-box;}
+button {width: 100%; padding: 12px; background-color: #3b82f6; color: white; border: none; border-radius: 8px; cursor: pointer;}
